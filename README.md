@@ -5,6 +5,43 @@
 
 # Woff
 
+## ⬇ Ladda ner
+
+### 🎮 [Ladda ner spelet (Woff 0.1.2, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.2/Woff-0.1.2-windows.zip)
+
+### 🖥️ [Ladda ner servern (Woff 0.1.2, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.2/WoffServer-0.1.2-windows.zip)
+
+Servern behövs bara om du vill ha en egen server som är igång hela tiden. Äldre versioner finns under
+[Releases](https://github.com/phedberg/Woff-releases/releases).
+
+## Så fungerar det
+
+**Spela**
+
+1. Ladda ner spelet och packa upp zip-filen.
+2. Öppna mappen `Woff` och starta `Woff.exe`.
+3. Skapa en egen värld, eller välj **Anslut till en väns värld** och skriv serverns adress. Porten är 1414.
+
+**Kör en egen server**
+
+1. Ladda ner servern och packa upp zip-filen.
+2. Öppna mappen `WoffServer` och starta `start_server.bat`.
+3. Vid första starten skapas `server.cfg`. Där ändrar du namn på världen, lösenord, port och annat. Starta om
+   servern efteråt.
+4. Öppna UDP-portarna 1414 och 1415 i routern om vänner utanför ditt nätverk ska kunna ansluta.
+
+**Nya versioner kommer av sig själva**
+
+| | Vad som händer | Vad du behöver göra |
+|---|---|---|
+| **Spelet** | Kollar efter en ny version vid varje start. Laddar ner, installerar och startar om. | Klicka på **Uppdatera nu** |
+| **Servern** | Kollar vid start, varje timme och när någon med en nyare version ansluter. Varnar spelarna, sparar, installerar och startar om. | Ingenting |
+
+Du behöver alltså bara ladda ner härifrån en gång. Inställningar, världar och karaktärer finns kvar efter
+varje uppdatering.
+
+## Om spelet
+
 Woff är ett komiskt men ganska avancerat rollspel i en stor, handmålad fantasyvärld. Du börjar i en
 fridfull by med en vinglig fysikgubbe som snubblar, vinglar och flyger iväg när den får en ordentlig
 smäll. Sedan går färden ut i världen: från de snälla ängarna till sumpmarker, öknar, askvidder,
@@ -23,16 +60,6 @@ frostvidder och till sist Världsträdets rötter, där fienderna är på nivå 
 - **Upptäck:** utsiktsplatser, lyor, kapplöpningar och leder att hitta.
 - **Dag och natt, väder och högtider** som ändrar hur världen ser ut.
 - **Spela tillsammans:** öppna din värld för vänner, eller kör en egen server.
-
-## Ladda ner och spela
-
-### [⬇ Ladda ner den senaste versionen](https://github.com/phedberg/Woff-releases/releases/latest)
-
-Det färdiga spelet och den färdiga servern ligger under **Assets** på den sidan:
-
-- **Spelet:** `Woff-<version>-windows.zip`. Packa upp mappen `Woff` och starta `Woff.exe`.
-- **Servern:** `WoffServer-<version>-windows.zip`. Packa upp mappen `WoffServer` och starta `start_server.bat`.
-  Inställningsfilen `server.cfg` skapas med standardvärden första gången servern startar.
 
 ## Uppdateringar
 
