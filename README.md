@@ -26,16 +26,22 @@ frostvidder och till sist Världsträdets rötter, där fienderna är på nivå 
 
 ## Ladda ner och spela
 
-Den senaste versionen finns under **Releases** till höger på sidan.
+### [⬇ Ladda ner den senaste versionen](https://github.com/phedberg/Woff-releases/releases/latest)
 
-- **Spelet:** ladda ner `Woff-<version>-windows.zip`, packa upp och starta `Woff.exe`.
-- **Servern:** ladda ner `WoffServer-<version>-windows.zip`, packa upp och starta `start_server.bat`.
+Det färdiga spelet och den färdiga servern ligger under **Assets** på den sidan:
+
+- **Spelet:** `Woff-<version>-windows.zip`. Packa upp mappen `Woff` och starta `Woff.exe`.
+- **Servern:** `WoffServer-<version>-windows.zip`. Packa upp mappen `WoffServer` och starta `start_server.bat`.
+  Inställningsfilen `server.cfg` skapas med standardvärden första gången servern startar.
 
 ## Uppdateringar
 
 **Spelet** kollar efter en ny version när det startar, visar vad som är nytt och frågar om du vill
 uppdatera. Säger du ja laddas den ner och spelet startar om av sig självt. Inget installeras utan att du
 säger ja.
+
+**Dina inställningar, världar och karaktärer finns kvar efter en uppdatering**, både i spelet och på servern.
+Bara programfilerna byts ut.
 
 **Servern** visar sin version överst i fönstret, och rad 3 säger om det finns en nyare. Det finns två sätt
 att uppdatera:
@@ -50,7 +56,8 @@ Så går en serveruppdatering till:
 1. Den nya versionen laddas ner och kontrolleras medan alla spelar vidare.
 2. Spelarna får veta att servern uppdateras om 30 sekunder.
 3. När 15 sekunder är kvar kopplas alla ner, och allt sparas.
-4. Filerna byts och servern startar igen av sig själv. Världen, karaktärerna och `server.cfg` rörs inte.
+4. Filerna byts och servern startar igen av sig själv. Världen, karaktärerna, `server.cfg` och
+   ändringar i `start_server.bat` rörs inte.
 
 Den som kopplades ner, eller som försöker ansluta under tiden, behöver inte göra något: spelet väntar och
 ansluter av sig självt när servern är tillbaka. I serverlistan står det att servern uppdateras, och vilken
@@ -65,6 +72,10 @@ versioner. Starta alltid servern med `start_server.bat`, så stannar den i samma
 Skriv `hjälp` (`help`) i serverns fönster för alla kommandon. Språket väljs med `language` i `server.cfg`.
 
 ## Release notes
+
+### 0.1.2 – 2026-12-17
+- Servern missade nya versioner när den kollade direkt efter starten. Det är rättat.
+- Spelet städar efter sig när det har uppdaterats, så att bara spelets egna filer ligger kvar i mappen.
 
 ### 0.1.0 – 2026-12-17
 - Spelet kollar efter nya versioner när det startar. Finns det en ny version visas vad som är nytt, och du väljer själv om du vill uppdatera.
