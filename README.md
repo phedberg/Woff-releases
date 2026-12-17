@@ -11,24 +11,57 @@
 
 ### 🖥️ [Ladda ner servern (Woff 0.1.2, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.2/WoffServer-0.1.2-windows.zip)
 
-Servern behövs bara om du vill ha en egen server som är igång hela tiden. Äldre versioner finns under
+Servern behövs bara om du vill ha en egen server som är igång hela tiden. Från och med nästa version finns
+båda även för Linux. Äldre versioner finns under
 [Releases](https://github.com/phedberg/Woff-releases/releases).
 
+## Installera
+
+### Spelet på Windows
+
+1. Ladda ner spelet, högerklicka på zip-filen och välj **Extrahera alla**. Starta inte spelet inifrån zip-filen.
+2. Öppna mappen `Woff` och dubbelklicka på `Woff.exe`.
+3. Om Windows visar en blå ruta: klicka på **Mer information** och sedan **Kör ändå**. Den visas för att spelet
+   är nytt och inte signerat.
+4. Skapa en egen värld, eller välj **Anslut till en väns värld** och skriv serverns adress. Porten är 1414.
+
+Det finns inget installationsprogram. Vill du ta bort spelet raderar du mappen.
+
+### Servern på Windows
+
+1. Ladda ner servern och packa upp zip-filen på samma sätt.
+2. Öppna mappen `WoffServer` och dubbelklicka på `start_server.bat`. Fönstret som öppnas är serverns konsol.
+3. Vid första starten skapas `server.cfg`. Där ändrar du världens namn, lösenord, port och annat. Skriv
+   `restart` i konsolen efteråt.
+4. Om Windows brandvägg frågar: tillåt åtkomst.
+5. Öppna UDP-portarna 1414 och 1415 i routern om vänner utanför ditt nätverk ska kunna ansluta.
+6. Stäng servern med `stopp`, så sparas allt.
+
+### Spelet på Linux (alternativ, från nästa version)
+
+Kräver 64-bitars Linux (x86_64) och ett grafikkort med Vulkan.
+
+```sh
+unzip Woff-*-linux.zip
+cd Woff
+./Woff.x86_64
+```
+
+### Servern på Linux (alternativ, från nästa version)
+
+Kräver 64-bitars Linux (x86_64). Inget skrivbord eller grafikkort behövs.
+
+```sh
+unzip WoffServer-*-linux.zip
+cd WoffServer
+./start_server.sh
+```
+
+Resten fungerar som på Windows: ändra i `server.cfg`, skriv `restart` och öppna UDP-portarna 1414 och 1415. Starta
+servern i `tmux` eller `screen` om den ska fortsätta när du loggar ut. Startar inte programmet: kör
+`chmod +x *.x86_64 *.sh` i mappen.
+
 ## Så fungerar det
-
-**Spela**
-
-1. Ladda ner spelet och packa upp zip-filen.
-2. Öppna mappen `Woff` och starta `Woff.exe`.
-3. Skapa en egen värld, eller välj **Anslut till en väns värld** och skriv serverns adress. Porten är 1414.
-
-**Kör en egen server**
-
-1. Ladda ner servern och packa upp zip-filen.
-2. Öppna mappen `WoffServer` och starta `start_server.bat`.
-3. Vid första starten skapas `server.cfg`. Där ändrar du namn på världen, lösenord, port och annat. Starta om
-   servern efteråt.
-4. Öppna UDP-portarna 1414 och 1415 i routern om vänner utanför ditt nätverk ska kunna ansluta.
 
 **Nya versioner kommer av sig själva**
 
