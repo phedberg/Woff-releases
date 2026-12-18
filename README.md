@@ -1,18 +1,20 @@
 # ⚠️ ALPHA ⚠️
 
 > [!CAUTION]
-> ## This is an alpha
+> ## This is an alpha, A LOT is missing, incorrect, unbalanced, etc. If you find anything you’d like to see changed, please let me know/just leave a comment here in the repo. I read everything.
 
 # Woff
 
 ## ⬇ Ladda ner
 
-### 🎮 [Ladda ner spelet (Woff 0.1.2, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.2/Woff-0.1.2-windows.zip)
+### 🎮 [Ladda ner spelet (Woff 0.1.3, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.3/Woff-0.1.3-windows.zip)
 
-### 🖥️ [Ladda ner servern (Woff 0.1.2, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.2/WoffServer-0.1.2-windows.zip)
+### 🖥️ [Ladda ner servern (Woff 0.1.3, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.3/WoffServer-0.1.3-windows.zip)
 
-Servern behövs bara om du vill ha en egen server som är igång hela tiden. Från och med nästa version finns
-båda även för Linux. Äldre versioner finns under
+Servern behövs bara om du vill ha en egen server som är igång hela tiden. Finns även för Linux:
+[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.3/Woff-0.1.3-linux.zip) och
+[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.3/WoffServer-0.1.3-linux.zip)
+(filerna som slutar på `-linux.zip`). Äldre versioner finns under
 [Releases](https://github.com/phedberg/Woff-releases/releases).
 
 ## Installera
@@ -37,7 +39,7 @@ Det finns inget installationsprogram. Vill du ta bort spelet raderar du mappen.
 5. Öppna UDP-portarna 1414 och 1415 i routern om vänner utanför ditt nätverk ska kunna ansluta.
 6. Stäng servern med `stopp`, så sparas allt.
 
-### Spelet på Linux (alternativ, från nästa version)
+### Spelet på Linux (alternativ)
 
 Kräver 64-bitars Linux (x86_64) och ett grafikkort med Vulkan.
 
@@ -47,7 +49,7 @@ cd Woff
 ./Woff.x86_64
 ```
 
-### Servern på Linux (alternativ, från nästa version)
+### Servern på Linux (alternativ)
 
 Kräver 64-bitars Linux (x86_64). Inget skrivbord eller grafikkort behövs.
 
@@ -132,6 +134,26 @@ versioner. Starta alltid servern med `start_server.bat`, så stannar den i samma
 Skriv `hjälp` (`help`) i serverns fönster för alla kommandon. Språket väljs med `language` i `server.cfg`.
 
 ## Release notes
+
+### 0.1.3 – 2026-12-18
+- Spelet och servern finns nu också för Linux, som ett alternativ. De uppdaterar sig själva på samma sätt som på Windows.
+- Bryts anslutningen till en server försöker spelet ansluta igen av sig självt. Det gäller även om servern börjar uppdateras medan du laddar in i världen. Tidigare kunde du då hamna ensam i en tom värld.
+- Mycket högre FPS. I våra tester (bärbar dator med RTX 5060, grafiknivå Låg) går spelet nu över 100 bilder per sekund i byarna, huvudstaden och ute i zonerna, och dessutom i full upplösning i stället för nedskalat. Det största lyftet syns i byar med många invånare och i strider med många fiender.
+- Nytt val under Grafik: "Ritning i egen tråd". Då ritas bilden samtidigt som spelet räknar, vilket ofta ger 20–80 % fler bilder per sekund. Godot kallar läget experimentellt, så det är avstängt från början och gäller från nästa start. Kraschar spelet med valet på stängs det av automatiskt.
+- Har man varit i huvudstaden och går tillbaka till startbyn tappade spelet en fjärdedel av sina bilder per sekund, eftersom staden fanns kvar i bakgrunden. Det är rättat.
+- Gubben syns igen i karaktärsfönstret (I) och i porträttet uppe till vänster. Där syntes bara ögonen och manteln.
+- Manteln försvann när kameran var mer än 18 meter bort och hackade när man rörde sig. Nu sitter den fast på axlarna och syns på samma avstånd som gubben.
+- Båtturen hackar inte längre: skeppet och du på däck rör dig jämnt med kameran, även över 60 bilder per sekund.
+- Varje ras har fått åtta egna besvärjelser med egna rörelser och effekter: till exempel kastar dvärgar krutdunkar, gnomer skjuter iväg sig själva ur en kanon, alver kallar ner stjärnfall, zombier slänger sin egen arm, drakfolket sprutar eld och varulvar ylar fram andevargar. De låses upp på nivå 2, 6, 12, 20, 28, 38, 50 och 64, kostar ingenting men har nedkylning, och fungerar i alla klasser. Använd dem med Ctrl + 1–8 eller genom att klicka.
+- Gångarna i grottorna är mycket större: ungefär 70 % bredare och högre till taket.
+- Rättat: rasbesvärjelser som flyttar dig (till exempel Skogsvandring, Rökpuff, Propellermössa och Drakvingar) kunde placera dig inne i berget i grottor eller inne i hus och klippor, så att allt blev mörkt och bilden hoppade. Nu stannar du före väggar och landar alltid på riktigt golv.
+- Ny besvärjelsebok (P, eller boken i menyn till höger) som visar alla klassens förmågor och rasens besvärjelser med nivå, kostnad, nedkylning och beskrivning. Klicka på en ikon för att använda den.
+- Rutorna i åtgärdsraden kan nu flyttas: dra en ruta till en annan för att byta plats, dra ut den ur raden för att ta bort den, eller dra en ikon från besvärjelseboken till valfri ruta. Ordningen sparas med karaktären, och "Återställ åtgärdsraden" i boken lägger tillbaka allt. Ett klick i raden verkställs nu när du släpper musknappen, så att en dragning inte råkar kasta något.
+- Åtgärdsraden är ny: två rader i en utsmyckad ram med en stenvarg i varje ände. Rasens besvärjelser ligger i övre raden och klassens förmågor i den nedre. Erfarenhetsmätaren är en tunn lila rad mellan raderna, och den visar siffrorna när du håller musen över den. Kastmätaren ligger strax ovanför raden.
+- Namn, titlar, livmätare och "!"/"?" ovanför figurerna blåses inte längre upp till jättetext när någon står nära kameran, och de krymper med avståndet som figurerna, så att byar och städer inte drunknar i text när man zoomar ut. "!" sitter alltid strax ovanför namnet och har inget stort sken längre. Vanliga bybor visar bara sitt namn (inte "<Bybo>"), och deras namn syns inom 25 meter.
+- Värdshusvärden frågar först om byn ska bli ditt nya hem innan hemstenen flyttas dit.
+- Nya fiender byggs lite i taget, så att flera läger inte bygger samtidigt och ger ryck när man springer.
+- Den dynamiska upplösningen sänker bara bildkvaliteten när det faktiskt är grafikkortet som inte hinner med. Annars ritas bilden i full skärpa.
 
 ### 0.1.2 – 2026-12-17
 - Servern missade nya versioner när den kollade direkt efter starten. Det är rättat.
