@@ -1,7 +1,7 @@
 # ⚠️ ALPHA ⚠️
 
 > [!CAUTION]
-> ## This is an alpha, A LOT is missing, incorrect, unbalanced, etc. If you find anything you’d like to see changed, please let me know/just leave a comment here in the repo. I read everything.
+> ## This is an alpha
 
 # Woff
 
