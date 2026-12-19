@@ -7,13 +7,13 @@
 
 ## ⬇ Ladda ner
 
-### 🎮 [Ladda ner spelet (Woff 0.1.4, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.4/Woff-0.1.4-windows.zip)
+### 🎮 [Ladda ner spelet (Woff 0.1.5, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.5/Woff-0.1.5-windows.zip)
 
-### 🖥️ [Ladda ner servern (Woff 0.1.4, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.4/WoffServer-0.1.4-windows.zip)
+### 🖥️ [Ladda ner servern (Woff 0.1.5, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.5/WoffServer-0.1.5-windows.zip)
 
 Servern behövs bara om du vill ha en egen server som är igång hela tiden. Finns även för Linux:
-[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.4/Woff-0.1.4-linux.zip) och
-[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.4/WoffServer-0.1.4-linux.zip)
+[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.5/Woff-0.1.5-linux.zip) och
+[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.5/WoffServer-0.1.5-linux.zip)
 (filerna som slutar på `-linux.zip`). Äldre versioner finns under
 [Releases](https://github.com/phedberg/Woff-releases/releases).
 
@@ -135,6 +135,11 @@ Skriv `hjälp` (`help`) i serverns fönster för alla kommandon. Språket väljs
 
 ## Release notes
 
+### 0.1.5 – 2026-12-19
+- All text och alla kanter i menyer och rutor är nu knivskarpa. Har du valt en annan upplösning än skärmens egen gäller den bara 3D-bilden, så spelet går lika snabbt som förut men texten blir inte längre suddig.
+- Servern sparar nu allt i sin egen mapp: inställningarna, världarna och karaktärerna som förut, och nu även cacheminnena (i mappen "data" bredvid serverprogrammet). Hela servern kan flyttas genom att man flyttar mappen. Gamla cacheminnen i användarmappen byggs om automatiskt första gången.
+- Spelarens ram med ansiktsbilden kostar mycket mindre, vilket ger högre FPS överallt.
+
 ### 0.1.4 – 2026-12-19
 - Alla dungeons är inte längre grottor. Fyra av dem ligger nu under öppen himmel, var och en med egen himmel, egen sol och egen stämning:
   - Grodkungens Träsk är en dimmig sumpmark med vattenhål, sumpcypresser, vass, näckrosor och irrbloss.
@@ -143,6 +148,7 @@ Skriv `hjälp` (`help`) i serverns fönster för alla kommandon. Språket väljs
   - Apgudens Tempel är rasade ruiner i djungeln, med jätteträd, palmer, lianer över murarna och kullfallna kolonner.
   - Sjunkna Skeppet är en skärgård av klippöar i ett turkost hav, med palmer, vrak som ligger på sidan vid stränderna, drivved och bryggor. Faller du i vattnet sköljer vågorna upp dig på stranden igen.
   - Varulvslyan är en skogsglänta i månsken, med höga granar, en stencirkel kring en lägereld, lysande svampar och eldflugor.
+- Ingångarna till de öppna dungeonsen ser inte längre ut som gruvor. Träsket har sumpträd, gölar och hängande mossa, borgen har torn, tinnar och fanor, ruinerna har djungelträd, lianer och kullfallna kolonner, himmelsöarna står bland moln och svävande stenar, skärgården har palmer, sand, ett ankare och last på kajen, och skogsgläntan har höga granar, lysande svampar och en vedtrave.
 - Ingångarna och skylten uppe till höger säger nu vad det är för slags dungeon (grotta, träsk, borg, ruiner, himmelsöar, skärgård eller skogsglänta).
 - Stridshästen rör sig mer levande: den rullar lite från sida till sida i galoppen, lutar in i svängarna och låter halsen och huvudet gå först. Ryttaren lutar med i svängen och fjädrar i sadeln i stället för att studsa lika mycket som hästen.
 - Knappen "Spara nu" i menyn är borttagen. Spelet sparar allt av sig självt: med jämna mellanrum, när du byter karaktär, när du byter till ett annat fönster och när du avslutar eller stänger spelet.
