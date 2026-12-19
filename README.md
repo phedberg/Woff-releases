@@ -7,13 +7,13 @@
 
 ## ⬇ Ladda ner
 
-### 🎮 [Ladda ner spelet (Woff 0.1.3, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.3/Woff-0.1.3-windows.zip)
+### 🎮 [Ladda ner spelet (Woff 0.1.4, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.4/Woff-0.1.4-windows.zip)
 
-### 🖥️ [Ladda ner servern (Woff 0.1.3, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.3/WoffServer-0.1.3-windows.zip)
+### 🖥️ [Ladda ner servern (Woff 0.1.4, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.4/WoffServer-0.1.4-windows.zip)
 
 Servern behövs bara om du vill ha en egen server som är igång hela tiden. Finns även för Linux:
-[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.3/Woff-0.1.3-linux.zip) och
-[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.3/WoffServer-0.1.3-linux.zip)
+[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.4/Woff-0.1.4-linux.zip) och
+[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.4/WoffServer-0.1.4-linux.zip)
 (filerna som slutar på `-linux.zip`). Äldre versioner finns under
 [Releases](https://github.com/phedberg/Woff-releases/releases).
 
@@ -135,6 +135,24 @@ Skriv `hjälp` (`help`) i serverns fönster för alla kommandon. Språket väljs
 
 ## Release notes
 
+### 0.1.4 – 2026-12-19
+- Alla dungeons är inte längre grottor. Fyra av dem ligger nu under öppen himmel, var och en med egen himmel, egen sol och egen stämning:
+  - Grodkungens Träsk är en dimmig sumpmark med vattenhål, sumpcypresser, vass, näckrosor och irrbloss.
+  - Glödfjällets Drakborg är en borg under en blodröd skymningshimmel, med höga murar och tinnar, runda torn med glödande fönster, fanor, eldfat och drakben på borggårdarna. En vulkan syns på håll.
+  - Dimmans Hjärta är en rad flytande öar högt uppe i himlen, förbundna med smala stenstigar, med svävande stenar och moln runt omkring. Faller du över kanten bär vinden dig tillbaka.
+  - Apgudens Tempel är rasade ruiner i djungeln, med jätteträd, palmer, lianer över murarna och kullfallna kolonner.
+  - Sjunkna Skeppet är en skärgård av klippöar i ett turkost hav, med palmer, vrak som ligger på sidan vid stränderna, drivved och bryggor. Faller du i vattnet sköljer vågorna upp dig på stranden igen.
+  - Varulvslyan är en skogsglänta i månsken, med höga granar, en stencirkel kring en lägereld, lysande svampar och eldflugor.
+- Ingångarna och skylten uppe till höger säger nu vad det är för slags dungeon (grotta, träsk, borg, ruiner, himmelsöar, skärgård eller skogsglänta).
+- Stridshästen rör sig mer levande: den rullar lite från sida till sida i galoppen, lutar in i svängarna och låter halsen och huvudet gå först. Ryttaren lutar med i svängen och fjädrar i sadeln i stället för att studsa lika mycket som hästen.
+- Knappen "Spara nu" i menyn är borttagen. Spelet sparar allt av sig självt: med jämna mellanrum, när du byter karaktär, när du byter till ett annat fönster och när du avslutar eller stänger spelet.
+- Ljuset ute i världen är mjukare och mer målat: skuggorna tar färg av området du är i (blågrönt i skogen, lila i snön, varmt i öknen) i stället för att lysa starkt blå på sand och snö.
+- Färjorna man reser med är dubbelt så stora och går att gå in i: landgången leder in genom en port i skrovet till däcket under, med en salong med långbord, hängmattor och kanoner, en korridor med hytter och ett lastrum. Trappor leder upp till däck, till kaptenshytten och mässen i aktern och till kabyssen i fören, och ratten står uppe på akterkastellet.
+- Ny skademätare (DPS) nere till höger. Den visar hur mycket skada du gör per sekund och sammanlagt, både i den pågående striden och totalt. I en grupp får varje gruppkamrat en egen stapel i sin klassfärg, och längst ner står hela gruppens skada. Klicka på din egen rad för att se hur mycket varje förmåga gör. Klicka på rubriken för att växla mellan striden och totalen, och på pilen för att nollställa. Mätaren räknar samma tal som skadesiffrorna över fienderna. Tryck U eller använd den nya knappen i ikonmenyn till höger för att visa eller dölja den. Det går också under Esc → Ljud & UI.
+- Figurerna är billigare att rita: alla småbitar på en gubbe eller ett monster (remmar, spännen, rustningsplåtar, horn, taggar) ritas nu som en enda del som böjer sig med kroppen, i stället för ett trettiotal delar var. Det ger fler bilder per sekund där många figurer syns samtidigt, till exempel i strider med många fiender och i byar med många invånare. Monstren har dessutom fått enklare former på håll, och deras rundade delar är byggda av färre hörn. Sammanlagt ritas figurerna med mindre än hälften så många hörn som förut. Utseendet är detsamma.
+- Grottbossarnas glöd, ljuskanten som visar en figurs nivå och frost- och brandglöden försvann när figuren blinkade till av en träff. Nu kommer de tillbaka när blinket slocknat. Frostglöden syns också när den kommer i samma ögonblick som träffen.
+- Grottorna har fått var sin stämning: mörkare, med en tydlig färgton per grotta och ljus som kommer från lava, kristaller, sprickor och lyktor. Lavagrottorna har glödande sprickor i golvet, isgraven är kall och blålila, kristallvalvet blåsvart. Eldfaten bländar inte längre, och taggiga klipptänder hänger längs takkanterna.
+
 ### 0.1.3 – 2026-12-18
 - Spelet och servern finns nu också för Linux, som ett alternativ. De uppdaterar sig själva på samma sätt som på Windows.
 - Bryts anslutningen till en server försöker spelet ansluta igen av sig självt. Det gäller även om servern börjar uppdateras medan du laddar in i världen. Tidigare kunde du då hamna ensam i en tom värld.
@@ -145,6 +163,14 @@ Skriv `hjälp` (`help`) i serverns fönster för alla kommandon. Språket väljs
 - Manteln försvann när kameran var mer än 18 meter bort och hackade när man rörde sig. Nu sitter den fast på axlarna och syns på samma avstånd som gubben.
 - Båtturen hackar inte längre: skeppet och du på däck rör dig jämnt med kameran, även över 60 bilder per sekund.
 - Varje ras har fått åtta egna besvärjelser med egna rörelser och effekter: till exempel kastar dvärgar krutdunkar, gnomer skjuter iväg sig själva ur en kanon, alver kallar ner stjärnfall, zombier slänger sin egen arm, drakfolket sprutar eld och varulvar ylar fram andevargar. De låses upp på nivå 2, 6, 12, 20, 28, 38, 50 och 64, kostar ingenting men har nedkylning, och fungerar i alla klasser. Använd dem med Ctrl + 1–8 eller genom att klicka.
+- Striderna känns mer: skadan, siffran och blodet kommer nu när vapnet faktiskt träffar i svingen i stället för när du börjar svinga. Fienden blinkar till vid varje träff, träffen fryser bilden en kort stund, siffrorna studsar upp, och fiendens livmätare visar en ljus bit för skadan du just gjorde som sedan rinner ner.
+- Rättat: när du spelar på en server sjunker fiendens livmätare nu direkt när du träffar, i stället för en stund senare.
+- Varje vapensort låter olika när den träffar: svärd och sablar klingar, dolkar sticker, yxor knakar, klubbor och hammare dunsar tungt, stavar knackar och knytnävar smäller. Dödsslaget har ett eget, djupare ljud och fryser bilden lite längre. Förmågor du använder på nära håll känns nu som vapenslagen.
+- När du själv blir träffad blinkar gubben rött och en röd kant sveper in från skärmens kanter, starkare ju hårdare slaget var. Under en fjärdedel liv pulserar kanten och du hör hjärtat slå, snabbare ju närmare döden du är.
+- Fienderna tar emot slagen tydligare: ju större del av livet ett slag tar, desto mer viker de sig och desto längre tar det innan de rätar på sig. Dödsslaget hålls kvar ett ögonblick innan fienden faller, och kroppen glider en bit av slagets kraft (aldrig in i väggar).
+- Gubbarna rör sig mjukare och mer levande: armbågarna är lätt böjda när man går och nästan i rät vinkel när man springer, armarna släpar lite efter benen, och hälen sparkas upp bakom i språnget. Stegen hackar inte längre när man ökar eller minskar farten.
+- Varje ras har sin egen gång: dvärgar och gnomer tar många korta, snabba steg (gnomerna studsar), alver går raka och lätta med långa kliv, zombier haltar på ett stelt ben med en arm som hänger och huvudet på sned, drakfolket och varulvarna går tunga och breda.
+- Även när de står still skiljer sig raserna: dvärgar, drakfolk och varulvar står bredbent, varulvar och drakfolk andas tungt och djupt, gnomer andas snabbt och vippar på tårna, alver står lugna, och zombier gungar sakta och rycker till med huvudet ibland.
 - Gångarna i grottorna är mycket större: ungefär 70 % bredare och högre till taket.
 - Rättat: rasbesvärjelser som flyttar dig (till exempel Skogsvandring, Rökpuff, Propellermössa och Drakvingar) kunde placera dig inne i berget i grottor eller inne i hus och klippor, så att allt blev mörkt och bilden hoppade. Nu stannar du före väggar och landar alltid på riktigt golv.
 - Ny besvärjelsebok (P, eller boken i menyn till höger) som visar alla klassens förmågor och rasens besvärjelser med nivå, kostnad, nedkylning och beskrivning. Klicka på en ikon för att använda den.
