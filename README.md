@@ -7,13 +7,13 @@
 
 ## ⬇ Ladda ner
 
-### 🎮 [Ladda ner spelet (Woff 0.1.5, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.5/Woff-0.1.5-windows.zip)
+### 🎮 [Ladda ner spelet (Woff 0.1.6, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.6/Woff-0.1.6-windows.zip)
 
-### 🖥️ [Ladda ner servern (Woff 0.1.5, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.5/WoffServer-0.1.5-windows.zip)
+### 🖥️ [Ladda ner servern (Woff 0.1.6, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.6/WoffServer-0.1.6-windows.zip)
 
 Servern behövs bara om du vill ha en egen server som är igång hela tiden. Finns även för Linux:
-[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.5/Woff-0.1.5-linux.zip) och
-[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.5/WoffServer-0.1.5-linux.zip)
+[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.6/Woff-0.1.6-linux.zip) och
+[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.6/WoffServer-0.1.6-linux.zip)
 (filerna som slutar på `-linux.zip`). Äldre versioner finns under
 [Releases](https://github.com/phedberg/Woff-releases/releases).
 
@@ -134,6 +134,21 @@ versioner. Starta alltid servern med `start_server.bat`, så stannar den i samma
 Skriv `hjälp` (`help`) i serverns fönster för alla kommandon. Språket väljs med `language` i `server.cfg`.
 
 ## Release notes
+
+### 0.1.6 – 2026-12-20
+- Nivån betyder nu lika mycket på servrar som när man spelar själv. Förut gällde skillnaden i nivå bara utan server, så på en server kunde en nivå 40 besegra en nivå 55 utan problem. Nu gör du bara en bråkdel av skadan mot fiender långt över din nivå, missar ofta och tar mycket mer skada.
+- Fiender under din nivå är lite lättare: du gör upp till 30 % mer skada mot dem och tar upp till 40 % mindre skada. Det märks när man går upp i nivå.
+- Fönsterläget har nu ram och titelrad, så att man kan flytta spelet till en annan skärm. Byter man sedan till helskärm blir det på den skärm spelet ligger på, och spelet startar på samma skärm nästa gång.
+- Vargarna har fått en ny form: större huvud, kraftig nacke med en lurvig krage, djup bröstkorg, smal midja och en yvig svans. De flesta är grå eller mörkgrå. Vita vargar och vita björnar finns kvar men är ovanliga.
+- Fiender i dräkt, till exempel stråtrövare, är inte längre enfärgade från topp till tå: byxorna är mörkare, skorna är mörkt läder och huvan har en egen färg.
+- Läder och hud är mattare och ser målade ut, inte lackade.
+- Högre FPS utan att grafiken har ändrats, mest i huvudstaden, i byarna och där det går flockar av djur: figurer som står still eller syns på håll kostar mindre, djur och smådjur ritas i färre delar, och några små hack var fjärde sekund i byarna är borta.
+- Huvudstaden har fått ett auktionshus där spelarna köper och säljer föremål av varandra. Gå in och prata med en auktionär: sök bland allt som ligger ute (efter namn, sort, sällsynthet och bara det du kan använda), lägg ut något ur väskan för ett pris du väljer i 12, 24 eller 48 timmar, och ta tillbaka det du ångrar. Pengar för det du sålt, det du köpt och det som inte såldes hämtar du hos auktionären. Auktionshuset tar 5 % när något säljs. Är du inloggad får du veta direkt när något har sålts. Handlare runt om i riket lägger också ut varor och köper det spelarna säljer till rimliga priser, så det händer något även när få spelar. På en server är auktionshuset gemensamt för alla.
+- Alla hus i huvudstaden och i byarna går nu att gå in i: ställ dig vid dörren och tryck E. Inne finns möblerade rum med eldstad, lampor, hyllor, tunnor och fönster, och oftast någon som bor där. Familjernas hem, värdshus med stamgäster, rådhuset, bankvalvet (där du når din kista) och gillehuset ser alla olika ut.
+- Många hus i huvudstaden är butiker med en handlare bakom disken: alkemister och örtkvinnor, bagare, slaktare, bryggare, kryddkrämare, smeder och skräddare. Krögarna på värdshusen säljer mat och dryck.
+- Nya drycker hos alkemisterna och örtkvinnorna: läkedrycker i tre storlekar och manadrycker i två. De verkar direkt men delar en nedkylning på en minut.
+- Nya elixir som höjer en egenskap i en timme: Björnkraftens elixir (styrka), Lodjurets elixir (smidighet), Ekhjärtats elixir (uthållighet), Ugglans elixir (intellekt) och Fyrklöverns elixir (tur). Ju högre nivå elixiret har, desto mer ger det.
+- Man kan inte rida eller bli kråka inomhus. Loggar man ut inne i ett hus börjar man utanför dörren nästa gång.
 
 ### 0.1.5 – 2026-12-19
 - All text och alla kanter i menyer och rutor är nu knivskarpa. Har du valt en annan upplösning än skärmens egen gäller den bara 3D-bilden, så spelet går lika snabbt som förut men texten blir inte längre suddig.
