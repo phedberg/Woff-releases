@@ -7,13 +7,13 @@
 
 ## ⬇ Ladda ner
 
-### 🎮 [Ladda ner spelet (Woff 0.1.6, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.6/Woff-0.1.6-windows.zip)
+### 🎮 [Ladda ner spelet (Woff 0.1.7, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.7/Woff-0.1.7-windows.zip)
 
-### 🖥️ [Ladda ner servern (Woff 0.1.6, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.6/WoffServer-0.1.6-windows.zip)
+### 🖥️ [Ladda ner servern (Woff 0.1.7, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.7/WoffServer-0.1.7-windows.zip)
 
 Servern behövs bara om du vill ha en egen server som är igång hela tiden. Finns även för Linux:
-[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.6/Woff-0.1.6-linux.zip) och
-[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.6/WoffServer-0.1.6-linux.zip)
+[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.7/Woff-0.1.7-linux.zip) och
+[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.7/WoffServer-0.1.7-linux.zip)
 (filerna som slutar på `-linux.zip`). Äldre versioner finns under
 [Releases](https://github.com/phedberg/Woff-releases/releases).
 
@@ -134,6 +134,13 @@ versioner. Starta alltid servern med `start_server.bat`, så stannar den i samma
 Skriv `hjälp` (`help`) i serverns fönster för alla kommandon. Språket väljs med `language` i `server.cfg`.
 
 ## Release notes
+
+### 0.1.7 – 2026-12-21
+- Hela spelet finns nu på engelska, finska, norska, danska, franska och tyska: menyer, uppdrag, samtal med alla som bor i världen, föremål, besvärjelser, högtider, väder och platser. Byt språk i inställningarna.
+- Butikerna i husen får rätt namn på varje språk, till exempel "Bengt's Bakery" på engelska.
+- En server tar nu 32 spelare som standard (förut 16). Den som kör en egen server kan höja gränsen i serverns inställningar så högt datorn och uppkopplingen orkar.
+- Servern orkar många fler spelare samtidigt. Vi har provat med hundra spelare på en vanlig dator. Fiender som ingen spelare är nära vilar tills någon kommer, servern räknar inte längre ut grafik som ingen ser, och spelarnas lägen skickas samlade i stället för ett och ett.
+- Fiender som servern tar bort, till exempel kistvakter när alla gått därifrån, försvinner nu också hos spelarna. Förut kunde de bli kvar och stå stilla.
 
 ### 0.1.6 – 2026-12-20
 - Nivån betyder nu lika mycket på servrar som när man spelar själv. Förut gällde skillnaden i nivå bara utan server, så på en server kunde en nivå 40 besegra en nivå 55 utan problem. Nu gör du bara en bråkdel av skadan mot fiender långt över din nivå, missar ofta och tar mycket mer skada.
