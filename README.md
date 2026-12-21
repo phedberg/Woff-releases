@@ -7,13 +7,13 @@
 
 ## ⬇ Ladda ner
 
-### 🎮 [Ladda ner spelet (Woff 0.1.7, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.7/Woff-0.1.7-windows.zip)
+### 🎮 [Ladda ner spelet (Woff 0.1.8, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.8/Woff-0.1.8-windows.zip)
 
-### 🖥️ [Ladda ner servern (Woff 0.1.7, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.7/WoffServer-0.1.7-windows.zip)
+### 🖥️ [Ladda ner servern (Woff 0.1.8, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.8/WoffServer-0.1.8-windows.zip)
 
 Servern behövs bara om du vill ha en egen server som är igång hela tiden. Finns även för Linux:
-[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.7/Woff-0.1.7-linux.zip) och
-[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.7/WoffServer-0.1.7-linux.zip)
+[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.8/Woff-0.1.8-linux.zip) och
+[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.8/WoffServer-0.1.8-linux.zip)
 (filerna som slutar på `-linux.zip`). Äldre versioner finns under
 [Releases](https://github.com/phedberg/Woff-releases/releases).
 
@@ -134,6 +134,30 @@ versioner. Starta alltid servern med `start_server.bat`, så stannar den i samma
 Skriv `hjälp` (`help`) i serverns fönster för alla kommandon. Språket väljs med `language` i `server.cfg`.
 
 ## Release notes
+
+### 0.1.8 – 2026-12-21
+- Bossarna slåss med nya krafter: de rusar mot dig, sveper med svansen eller vapnet, sprutar eld, frost, gift eller skugga och slår i marken så att skalvvågor rullar ut. Varje kraft varnas med en ring eller linje på marken, så att du hinner flytta dig.
+- Bossar och elitfiender kan inte längre luras från en platå eller en trappa. Kommer de inte fram tar de ett jättesprång upp till dig.
+- Elitfienderna har fått en egen specialattack var.
+- Gubbarna springer mer verklighetstroget, med rörelser inspelade från riktiga människor. Krigare springer med sköld och svärd, jägare springer framåtlutade, zombier hasar fram, och alla andra springer på vanligt sätt.
+- Den som dricker något står nu och dricker ur en mugg, både spelaren och stadsborna.
+- Peter Larsson sitter på bryggkanten och dricker öl ur flaskan medan han metar.
+- Ett nytt och mer verklighetstroget fall när man dör: man ragglar, sjunker ner på knä och faller framstupa.
+- Mage och warlock dör på sitt eget sätt: de ragglar till och faller baklänges.
+- Fiender dör åt det håll slaget kommer ifrån: de faller baklänges, framstupa, sjunker ner på knä eller faller åt sidan. Fiender med sköld, med pilbåge och de som kastar besvärjelser har egna fall, och zombier segnar ihop på sitt eget sätt.
+- Gubbarna går också mer verklighetstroget, med längre steg, häl före tå och armar som svänger med. Det gäller spelare, stadsbor och fiender. Sköldbärare går med skölden framför sig, zombier hasar fram med armarna utsträckta, dvärgar och gnomer trampar på och varulvar och drakfolk går brett och tungt.
+- Ögonen syns ordentligt nu, med färgad iris och pupill. Förut såg de ut som vita kulor.
+- Hår och hud är mattare och huden har fått målade färgskiftningar, så att ansiktena inte ser ut som plast.
+- Nya kläder på gubbarna: tunikan vidgar sig i en kjol med veck och mörk fållkant under bältet, skjortan har en krage med snörning, och ärmarna slutar i en manschett eller är uppkavlade med lindade underarmar. Bältena har fått stora spännen med en hängande remände.
+- Många bybor går i höga stövlar med nedvikt krage. Huvorna ligger mjukt nerfällda i nacken.
+- Jägare bär ett koger med pilar på ryggen, och smygare ett skärp i en dov färg med en lång hängande ände.
+- Tunikor, förkläden och rockar har jämna fållar i stället för trasiga fransar, och lädervästar har inte längre ljusa fläckar där skjortan stack igenom.
+- Gubbarna ser mindre ut som muskelberg: smalare axlar och armar, och färre jättebreda bybor.
+- Skäggen består av mjuka tovor som hänger ner mot hakan, och mustascherna hänger ner förbi mungiporna i stället för att stå rakt ut.
+- Den som står med armarna i kors håller nu armarna framför bröstet. Förut försvann underarmarna in i kroppen.
+- Laddningsskärmen visar hur många procent som är klara av steget som laddas just nu.
+- Kvinnor ser mer kvinnliga ut: mjukare och kortare haka, mindre näsa, välvda ögonbryn och en mörk fransrad över ögonen, smalare hals, armar, händer och axlar och en smal midja. De flesta har långt hår, flätor, knut eller hästsvans, och många bybor bär klänningar som går ner till anklarna.
+- Lädervästar och remmar följer kvinnornas form, så att skjortan inte längre sticker ut som en mörk fläck på bröstet.
 
 ### 0.1.7 – 2026-12-21
 - Hela spelet finns nu på engelska, finska, norska, danska, franska och tyska: menyer, uppdrag, samtal med alla som bor i världen, föremål, besvärjelser, högtider, väder och platser. Byt språk i inställningarna.
