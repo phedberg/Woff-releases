@@ -7,13 +7,13 @@
 
 ## ⬇ Ladda ner
 
-### 🎮 [Ladda ner spelet (Woff 0.1.8, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.8/Woff-0.1.8-windows.zip)
+### 🎮 [Ladda ner spelet (Woff 0.1.9, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.9/Woff-0.1.9-windows.zip)
 
-### 🖥️ [Ladda ner servern (Woff 0.1.8, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.8/WoffServer-0.1.8-windows.zip)
+### 🖥️ [Ladda ner servern (Woff 0.1.9, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.9/WoffServer-0.1.9-windows.zip)
 
 Servern behövs bara om du vill ha en egen server som är igång hela tiden. Finns även för Linux:
-[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.8/Woff-0.1.8-linux.zip) och
-[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.8/WoffServer-0.1.8-linux.zip)
+[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.9/Woff-0.1.9-linux.zip) och
+[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.9/WoffServer-0.1.9-linux.zip)
 (filerna som slutar på `-linux.zip`). Äldre versioner finns under
 [Releases](https://github.com/phedberg/Woff-releases/releases).
 
@@ -134,6 +134,29 @@ versioner. Starta alltid servern med `start_server.bat`, så stannar den i samma
 Skriv `hjälp` (`help`) i serverns fönster för alla kommandon. Språket väljs med `language` i `server.cfg`.
 
 ## Release notes
+
+### 0.1.9 – 2026-12-22
+- Bossar och andra fiender som tappar flera saker lägger allt i en hög under en gyllene ljuspelare med glitter. Högerklicka eller tryck E för att öppna bytesfönstret och klicka på det du vill ha. Med Shift + klick tar du allt på en gång, både i fönstret och direkt på högen.
+- Din gubbe går ner på ett knä medan du plundrar och när du plockar upp något från marken.
+- Det du får dyker upp som kort med föremålets bild och namn ovanför handlingsraden och tonar sedan bort.
+- Frostkungens Gravkammare har fått ett blankt turkost isgolv med ljusa sprickor, mörka isväggar och ett kallt, klart ljus i alla salar och gångar. Fienderna syns tydligt mot isen.
+- Golven i alla grottor är lite ljusare och blankare än väggarna, så att gubbarna syns bättre mot golvet.
+- Fiender som slåss mot samma spelare sprider ut sig runt den i stället för att stå inuti varandra. Vargflockar och stråtrövare som cirklar runt dig byter håll i stället för att krocka.
+- Fiender tittar på den de slåss mot, och en fiende som står och vaktar följer dig med blicken när du kommer nära – innan den anfaller. Bybor tittar upp när du går förbi.
+- En fiende som får syn på dig stannar upp ett ögonblick och vänder sig mot dig innan den går till anfall. Resten av gruppen reagerar inte i exakt samma ögonblick.
+- Fiender sätter fart och bromsar mjukt i stället för att rusa iväg och tvärstanna. Stora fiender och bossar svänger långsammare, så att man hinner ta sig runt dem.
+- Fiender, monster och djur tar små steg när de vänder sig på stället i stället för att snurra runt på fötterna.
+- Monstrens och djurens ben hoppar inte längre till ett annat läge när de ändrar fart. Monster lutar sig framåt när de sätter fart och in i svängarna.
+- Illa skadade fiender haltar och hänger med huvudet.
+- Kvinnor går med ett eget, smalare steg.
+- Natten är ljusare och lättare att se i: starkare och mindre blått månljus, och ett svagt ljus runt dig så att gubbar och fiender nära dig inte blir svarta siluetter. Det känns fortfarande som natt, med stjärnor, månsken och tända fönster.
+- Dimma och dis ute i världen finns bara tidigt på morgonen (ungefär 04–09). Resten av dygnet är luften klar och man ser långt, även när vädret är dimmigt. Vill man ha dimma hela dygnet finns en ny inställning under Grafik: Dimma, från 0 till 100 % av hur tjock den var förut (30 % är lagom).
+- Legendariska set: varje klass har tolv egna set med sju delar var (vapen, huvud, axlar, bröst, ben, fötter och en pryl). Med 3, 5 och 7 delar av samma set på dig får du en bonus som passar klassen, till exempel mer rustning och liv för krigare, kortare nedkylning för magiker, livsstöld för häxmästare, mer läkning för helare, kritiska träffar för smygare och mer skada med pilbåge för jägare. Två set finns på nivå 20–35, tre på nivå 40–60, tre på nivå 80 och fyra på nivå 100. Det sista av dem, Evighetsseten, är det mäktigaste i världen.
+- Setdelarna droppar bara från bestämda bossar: grottbossar, stadsbossar och supereliter. Chansen är liten, så man får grinda: ungefär 12 % per bossdöd på nivå 20–35, 8 % på 40–60, 5 % på 80, 3 % på 100 och 1 % för Evighetsseten. Oftast hör delen till den klass du spelar, ibland till en annan.
+- Verktygstipset på en setdel visar setets namn, hur många delar du har på dig, alla tre bonusarna (de du har fått lyser grönt) och vilka bossar som tappar setet.
+- Två nya grottor på nivå 100 i Världsträdets zon: Rotdjupets Avgrund, där draken Nidhögg gnager på världsträdets rötter, och Stjärnsmedjan, där Mästersmeden Brokk smider stjärnor. De syns på kartan när du har varit nära, och var och en har en egen prestation.
+- Grottorna är lättare att se i: ingen dimma eller dis alls, ett neutralt ljus som visar formerna på väggar, golv och tak, och gubbar och fiender som behåller sina egna färger i stället för att smälta in i grottans ton. Lava, glödande sprickor, myzel och kristaller lyser bara här och där och bländar mindre.
+- Ny inställning under Grafik: Renderavstånd (Kort, Medel, Lång, Mycket lång, Extrem). Längre sikt kostar FPS. Lång är som förut.
 
 ### 0.1.8 – 2026-12-21
 - Bossarna slåss med nya krafter: de rusar mot dig, sveper med svansen eller vapnet, sprutar eld, frost, gift eller skugga och slår i marken så att skalvvågor rullar ut. Varje kraft varnas med en ring eller linje på marken, så att du hinner flytta dig.
