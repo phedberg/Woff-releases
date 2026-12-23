@@ -7,13 +7,13 @@
 
 ## ⬇ Ladda ner
 
-### 🎮 [Ladda ner spelet (Woff 0.1.9, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.9/Woff-0.1.9-windows.zip)
+### 🎮 [Ladda ner spelet (Woff 0.1.10, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.10/Woff-0.1.10-windows.zip)
 
-### 🖥️ [Ladda ner servern (Woff 0.1.9, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.9/WoffServer-0.1.9-windows.zip)
+### 🖥️ [Ladda ner servern (Woff 0.1.10, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.10/WoffServer-0.1.10-windows.zip)
 
 Servern behövs bara om du vill ha en egen server som är igång hela tiden. Finns även för Linux:
-[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.9/Woff-0.1.9-linux.zip) och
-[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.9/WoffServer-0.1.9-linux.zip)
+[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.10/Woff-0.1.10-linux.zip) och
+[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.10/WoffServer-0.1.10-linux.zip)
 (filerna som slutar på `-linux.zip`). Äldre versioner finns under
 [Releases](https://github.com/phedberg/Woff-releases/releases).
 
@@ -134,6 +134,42 @@ versioner. Starta alltid servern med `start_server.bat`, så stannar den i samma
 Skriv `hjälp` (`help`) i serverns fönster för alla kommandon. Språket väljs med `language` i `server.cfg`.
 
 ## Release notes
+
+### 0.1.10 – 2026-12-23
+- Ny huvudberättelse, "Den svarta saven": kungens spejare Hedda Gråkappa möter dig i Startbyn och tar dig genom alla 15 zoner, från Ängarna ända ner till Rotdjupets Avgrund. Varje kapitel har tre steg i zonens byar och slutar med zonens grottboss. Hedda rider i förväg och väntar på dig där berättelsen fortsätter. På kartan och minikartan syns hon med ett orange utropstecken eller frågetecken, också i byar du inte har hittat än.
+- Berättelsens steg är av många slag: samla det fienderna tappar, besegra fiender, bränn totempålar, tänd vårdkasar, bryt upp burar, öppna tunnor, leta upp en vilsen budbärare och följ henne hem, och besegra grottbossarna. Varje kapitel ger ett eget unikt föremål som passar din klass.
+- Har du redan kommit långt när du träffar Hedda kan du följa med från den zon du är i, eller börja från början i Startbyn. Har du vuxit ifrån berättelsen erbjuder hon att hoppa fram, och är du för låg nivå säger hon vilken nivå du behöver.
+- Byarna i varje zon har stigande nivå: den första byn du kommer till har zonens lägsta nivå, och byarna längre in blir svårare, så att du hela tiden rör dig framåt mot nästa zon.
+- Fiender tappar uppdragssaker. I samlauppdrag ligger saken kvar på marken där fienden föll, under en gyllene ljusstråle med namnet ovanför, och du går fram och plockar upp den. Sakerna passar fienden: kultister tappar amuletter, bergstroll tånaglar och pirater guldmynt.
+- Fienderna som ett uppdrag gäller syns oftare i uppdragsområdet och lite oftare i resten av zonen, också för dina vänner när ni spelar tillsammans.
+- Ny balans för uppdragen: varje uppdragsgivare har tre uppdrag i stället för fyra, vanliga uppdrag ger mindre XP än förut (mest i början), och uppdrag som ligger flera nivåer under dig ger bara lite XP. Berättelsen ger mer XP än vanliga uppdrag. Följer du den är du lagom stark när du kommer till nästa zon, och gör du alla uppdrag på vägen hamnar du bara några nivåer över. Byarnas uppdrag ger lite mer koppar var, så att du totalt får lika mycket koppar från uppdragen som förut.
+- Berättelsen och alla nya uppdragssaker finns på alla språk i spelet. Texten som dyker upp när du plockar upp en uppdragssak eller gör klart en del av ett uppdrag visar namnet på ditt språk, och långa uppdragstexter får inte längre en halvsvensk sista rad.
+- Ett uppdrag på en anslagstavla kunde få samma titel som ett uppdrag hos en uppdragsgivare ute i världen. Nu har alla uppdrag egna titlar.
+- Drakarna har fått en helt ny kropp. De går på bakbenen och vingarnas handleder, med fjällig hud, taggar längs ryggen och svansen, bakåtsvepta horn och glödande ögon. När de vrålar eller sprutar eld vecklar de ut vingarna och sömmarna på buken glöder, och elden kommer ur gapet och slår ner mot marken. De sveper med svansen, stampar så att marken skakar och faller med vingarna utbredda när de dör. Det gäller de vilda drakarna i Drakbranten, som nu är nästan svartröda, Urdraken Glödklo, Nidhögg Rotgnagaren och väktaren Azhur.
+- All förflyttning går nu långsammare: att gå, springa, simma, rida och flyga sker i 65 % av den tidigare farten, både med och utan riddjur. Farten är densamma på alla nivåer. Tidsgränserna i tävlingarna och Elias fart i kapplöpningen är sänkta lika mycket. Flygresor med flygmästarna går lika fort som förut.
+- Fallskada, som i WoW: faller du högre än ungefär 14 meter tar du skada som växer med höjden, och ett fall på ungefär 55 meter dödar även med fullt liv. Rustning hjälper inte. Vatten tar emot dig, och på en flygande mount eller under en flygresa faller du inte.
+- Den som kör en egen server kan i serverns inställningsfil ställa in spelarnas fart i procent och slå av eller på fallskadan och välja hur känslig den är.
+- Djur tappar inga pengar längre, som i WoW: vargar, björnar, rådjur och andra djur ger bara det de bär på (skinn, kött och liknande). Drakar tappar fortfarande guld.
+- Grottornas ingångar ser olika ut och står aldrig fritt ute i världen: porten är huggen in i ett berg, en kulle eller en snöig fjällsida, eller sitter i en herrgård, ett gravkapell, en pyramid, en borg med ringmur och kärntorn, ett trappstegstempel eller stammen på världsträdet, beroende på grottan.
+- Ljuspelaren över grottornas ingångar är svagare och syns bara när man kommer nära.
+- Tab byter fiende även mitt i en strid, och du slåss då med den nya fienden. Fiender framför dig och fiender som slåss med dig väljs först, den närmaste först.
+- Koordinater: under minikartan står det var du är, och på kartan (M) visas koordinaterna under muspekaren. En enhet är 10 meter.
+- Fyndtavlor: i varje by, stad och i huvudstaden står en fyndtavla bredvid uppdragstavlan (en snedställd karttavla med röda nålar, kompassros och turkos skylt). Där kan du sätta upp en lapp med vad du har hittat och koordinaterna dit. Alla i världen läser samma lappar, du kan ta ner dina egna, och "Visa vägen" sätter en markering dit på kartan.
+- Rättat ett fel i inställningsmenyn där reglaget för UI-skala gav felmeddelanden när man drog i det.
+- Gubben går ner på knä för allt han plockar upp: örter och blommor, insekter och småfynd, stjärnkristaller, gömda kistor och skattkistor, grottkistor, när han gräver efter skatter, högtidernas gömda saker och uppdragens örter och kistor. Malm hackas och fisk fiskas fortfarande stående.
+- Muspekaren skymmer inte längre texten: verktygstips för föremål, buffar, debuffar och knappar visas under handsken i stället för bakom den, och koordinaterna på kartan står ovanför pekaren.
+- På kartan (M) ser du vilket uppdrag ett område hör till när du håller muspekaren över det: namnet, vad du ska göra och om det spåras. Klickar du på området (eller på ett gult ?) blir det uppdraget du spårar.
+- Rökpelarna över fiendernas fästen är svagare och syns bara när man kommer nära (inom ungefär 450 meter).
+- Nya ikoner för alla förmågor, rasbesvärjelser, vapen, buffar och debuffar: målade i dubbel upplösning med skuggning, mörk kontur, slagskugga och penseltextur, på en målad bakgrund i förmågans färg med en smal mässingsram. Symbolerna är större och tydligare, och eldbollens låga ser ut som en riktig låga.
+- Katterna i knappradens ändar är utbytta mot två sittande lejon i förgylld brons med yvig man, som vaktar raden och tittar in mot den.
+- Nybörjarzonen är mycket lättare: på nivå 1–7 har fienderna halva livet och slår hälften så hårt, och varje nivå kräver bara hälften så mycket erfarenhet. Sedan blir det svårare för varje nivå, och från nivå 20 är allt som förut.
+- Vakterna i byar och städer hamnade ibland under marken. Nu står de alltid på marken. Detsamma gäller bybor och andra gubbar som föll genom marken medan världen laddades.
+- Man kan dra in fiender i byar och städer. Fienderna ger inte längre upp vid bygränsen utan följer med in, och vakterna kommer springande och hjälper till. Vakterna ser fiender som jagar någon på upp till 65 meters håll. Dödar en vakt en fiende som du har slagit får du ändå erfarenhet, byte och uppdragskredit. Lägren saknar vakter och är fortfarande fristäder.
+- Alla gubbar går att klicka på och markera. Handlare, uppdragsgivare, värdshusvärdar, flygmästare, hamnfolk, invånare och huvudstadens stadsbor får en grön ring och en målram med namn, titel och porträtt. Står man nära öppnas deras meny som förut. Vakter visar nu "Vakt" och sitt liv i målramen.
+- Nytt legendariskt riddjur: Solmanen, kungens flygande lejon. Den som har utforskat hela världen får honom av Kung Aldemar III i Solborgens tronsal. Kungen har då ett gyllene utropstecken över huvudet. Solmanen har en väldig man, en guldkrona, kungens blå sadel och stora vita vingar som blir gyllene mot spetsarna, och han flyger lika fort som den legendariska flygande hästen.
+- Världskartan (M) visar hur stor del av världen du har utforskat. Bara land räknas, inte hav och polaris. Kungen berättar också hur långt du har kommit när du hälsar på honom.
+- Ny prestation: Världens kartläggare (100 poäng). Du får den när du har utforskat hela världen.
+- Vildhästarna och gårdarnas hästar och kor har fått samma stil som stridshästen: formade kroppar med muskler, ledade ben med hovar och klövar, tjocka manar och svansar och många olika pälsar (bruna, svarta, skimlar, apelskimlar, skäckar, tigrerade, svart- och rödbrokiga kor, fjällkor med flera). De skrider, travar och galopperar, betar med mulen nere i gräset och tittar upp när du kommer. En arg vildhäst stegrar sig och slår med framhovarna, och när den faller viker sig benen och den lägger sig på sidan.
 
 ### 0.1.9 – 2026-12-22
 - Bossar och andra fiender som tappar flera saker lägger allt i en hög under en gyllene ljuspelare med glitter. Högerklicka eller tryck E för att öppna bytesfönstret och klicka på det du vill ha. Med Shift + klick tar du allt på en gång, både i fönstret och direkt på högen.
