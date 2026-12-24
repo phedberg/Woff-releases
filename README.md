@@ -7,13 +7,13 @@
 
 ## ⬇ Ladda ner
 
-### 🎮 [Ladda ner spelet (Woff 0.1.10, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.10/Woff-0.1.10-windows.zip)
+### 🎮 [Ladda ner spelet (Woff 0.1.11, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.11/Woff-0.1.11-windows.zip)
 
-### 🖥️ [Ladda ner servern (Woff 0.1.10, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.10/WoffServer-0.1.10-windows.zip)
+### 🖥️ [Ladda ner servern (Woff 0.1.11, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.11/WoffServer-0.1.11-windows.zip)
 
 Servern behövs bara om du vill ha en egen server som är igång hela tiden. Finns även för Linux:
-[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.10/Woff-0.1.10-linux.zip) och
-[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.10/WoffServer-0.1.10-linux.zip)
+[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.11/Woff-0.1.11-linux.zip) och
+[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.11/WoffServer-0.1.11-linux.zip)
 (filerna som slutar på `-linux.zip`). Äldre versioner finns under
 [Releases](https://github.com/phedberg/Woff-releases/releases).
 
@@ -134,6 +134,18 @@ versioner. Starta alltid servern med `start_server.bat`, så stannar den i samma
 Skriv `hjälp` (`help`) i serverns fönster för alla kommandon. Språket väljs med `language` i `server.cfg`.
 
 ## Release notes
+
+### 0.1.11 – 2026-12-24
+- Servern klarar många fler spelare samtidigt. I våra prov höll den full takt (60 uppdateringar i sekunden) med 100 och 200 spelare, och 55–59 med 300 spelare.
+- Servern sprider ut sitt arbete jämnt i stället för att göra mycket på en gång, så att spelet hackar mindre när många spelar. Fiender som tas bort, fiendernas val av mål och vilka fiender varje spelare ser sköts lite i taget. Har servern ändå för mycket att göra tänker fienderna lite mer sällan tills det lugnat sig. En enstaka lång stund, till exempel när någon loggar ut, räknas inte.
+- Servern bygger fiendernas läger och städer ett i taget, det närmaste först, och tar bort dem lite i taget, så att spelet inte hackar till för alla när många spelare kommer till nya trakter samtidigt. När du närmar dig en fiendestad byggs den också i mindre bitar, så att det inte hackar till hos dig heller.
+- Fienderna rör sig jämnare när ni spelar tillsammans: servern skickar deras lägen i jämn takt, och om nästa läge dröjer fortsätter fienden i samma fart i stället för att stanna upp.
+- Fiender dyker upp på ungefär 145 meters håll och försvinner först när de kommit en bit längre bort, så att de inte blinkar fram och tillbaka vid gränsen.
+- Andra spelare långt borta skickas inte längre till dig, bara de inom några hundra meter och dina gruppkamrater (som syns i gruppramarna och på kartan som förut). Det minskar nättrafiken mycket när många spelar.
+- Högre FPS utan att grafiken har ändrats: i våra prov 8–14 % fler bilder i sekunden i byar, städer, ute i zonerna, i luften och i grottorna.
+- Att räkna ut markens höjd tar ungefär 40 % kortare tid. Det ger högre FPS, världen byggs fortare runt dig när du rör dig, och servern blir klar med sin förberäkning av världen snabbare.
+- Gubben i väskans fönster och föremålens bilder ritas inte längre när väskan är stängd, och meddelanden som tonat bort på skärmen göms helt i stället för att ritas osynliga.
+- Skepp långt ute på havet kollas mer sällan. Skeppen nära dig seglar som förut.
 
 ### 0.1.10 – 2026-12-23
 - Ny huvudberättelse, "Den svarta saven": kungens spejare Hedda Gråkappa möter dig i Startbyn och tar dig genom alla 15 zoner, från Ängarna ända ner till Rotdjupets Avgrund. Varje kapitel har tre steg i zonens byar och slutar med zonens grottboss. Hedda rider i förväg och väntar på dig där berättelsen fortsätter. På kartan och minikartan syns hon med ett orange utropstecken eller frågetecken, också i byar du inte har hittat än.
