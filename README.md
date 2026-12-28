@@ -7,13 +7,13 @@
 
 ## ⬇ Ladda ner
 
-### 🎮 [Ladda ner spelet (Woff 0.1.13, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.13/Woff-0.1.13-windows.zip)
+### 🎮 [Ladda ner spelet (Woff 0.1.14, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.14/Woff-0.1.14-windows.zip)
 
-### 🖥️ [Ladda ner servern (Woff 0.1.13, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.13/WoffServer-0.1.13-windows.zip)
+### 🖥️ [Ladda ner servern (Woff 0.1.14, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.14/WoffServer-0.1.14-windows.zip)
 
 Servern behövs bara om du vill ha en egen server som är igång hela tiden. Finns även för Linux:
-[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.13/Woff-0.1.13-linux.zip) och
-[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.13/WoffServer-0.1.13-linux.zip)
+[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.14/Woff-0.1.14-linux.zip) och
+[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.14/WoffServer-0.1.14-linux.zip)
 (filerna som slutar på `-linux.zip`). Äldre versioner finns under
 [Releases](https://github.com/phedberg/Woff-releases/releases).
 
@@ -134,6 +134,24 @@ versioner. Starta alltid servern med `start_server.bat`, så stannar den i samma
 Skriv `hjälp` (`help`) i serverns fönster för alla kommandon. Språket väljs med `language` i `server.cfg`.
 
 ## Release notes
+
+### 0.1.14 – 2026-12-28
+- Eliterna slår hårdare: de gör 25 % mer skada än förut, både ute i världen och i grottorna. Bossarna är som förut.
+- Nybörjarzonen är inte lika lätt längre: på nivå 1–7 har fienderna 65 % av sitt liv och slår med 70 % av sin skada (förut hälften), och från nivå 16 är allt som vanligt (förut nivå 20). Erfarenheten som krävs per nivå är som förut.
+- Fiender under din nivå blir inte lika ofarliga: de slår högst 25 % svagare än på din egen nivå (förut 40 %), och du gör högst 20 % mer skada mot dem (förut 30 %).
+- Fiender långt under din nivå (grå) ger nu lite XP i stället för ingen alls, ungefär 2 % av vad de ger på sin egen nivå och minst 1 XP.
+- Nya menyer i samma stil överallt: mörka paneler med guldkant, guldrubriker och röda huvudknappar.
+- Startskärmen har en egen portal av sten med glödande runor, och genom den syns en solig sagostad med blå spiror. Runt om lyser en natthimmel med stjärnor. Världar och servrar listas till höger och Spela sitter längst ner i mitten. Menyn drar också mycket mindre kraft från grafikkortet än förut.
+- När du ansluter till en server visas vad som händer och en Avbryt-knapp. Språk, helskärm, UI-skala och ljud går nu att ställa in redan på startskärmen.
+- Slottet i startskärmens portal ser mer verkligt ut: murar av huggen sten med fogar, tinnar på murar och torn, blanka blå takpannor och korsvirkeshus. Sjön speglar slottet och krusar sig, solen kastar skuggor, och fönster, lyktor och guldspiror lyser med ett mjukt sken.
+- Karaktärsskärmen: gubben står nu på golvet i stället för att sjunka ner med fötterna.
+- Laddningsskärmen har samma stil, med en virvlande portal, ett tips och en förloppsindikator med guldram.
+- Karaktärsvalet visar din gubbe i en liten scen från zonen där den är, och scenen byts när du väljer en annan gubbe. Listan med namn, nivå och zon står till höger och "Gå in i världen" i mitten längst ner.
+- Nya gubbar skapas i en ljus hall: välj ras bland porträtten, klass bland ikonerna och kön, och anpassa sedan utseendet med pilknappar medan kameran glider fram till gubben. Ansiktsformen går nu också att välja.
+- Enter, Esc och piltangenterna fungerar på start- och karaktärsskärmen.
+- Esc-menyn i spelet är en smal panel med guldkant mitt i bilden och ligger nu ovanpå allt annat i gränssnittet. Esc går tillbaka ett steg i taget.
+- Inställningarna ligger i ett större fönster med flikar till vänster och en kort förklaring vid varje inställning. Avbryt lägger tillbaka allt som det var när fönstret öppnades, även språket. Standard återställer den flik som är öppen.
+- Tangenter och hjälp visas som en tabell med tangenten och vad den gör.
 
 ### 0.1.13 – 2026-12-28
 - Åtta unika saker som det bara finns en av i hela världen. Var och en väcks på sitt eget sätt och slutar med en svår boss:
