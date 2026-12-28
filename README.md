@@ -7,13 +7,13 @@
 
 ## ⬇ Ladda ner
 
-### 🎮 [Ladda ner spelet (Woff 0.1.11, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.11/Woff-0.1.11-windows.zip)
+### 🎮 [Ladda ner spelet (Woff 0.1.13, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.13/Woff-0.1.13-windows.zip)
 
-### 🖥️ [Ladda ner servern (Woff 0.1.11, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.11/WoffServer-0.1.11-windows.zip)
+### 🖥️ [Ladda ner servern (Woff 0.1.13, Windows)](https://github.com/phedberg/Woff-releases/releases/download/v0.1.13/WoffServer-0.1.13-windows.zip)
 
 Servern behövs bara om du vill ha en egen server som är igång hela tiden. Finns även för Linux:
-[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.11/Woff-0.1.11-linux.zip) och
-[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.11/WoffServer-0.1.11-linux.zip)
+[spelet](https://github.com/phedberg/Woff-releases/releases/download/v0.1.13/Woff-0.1.13-linux.zip) och
+[servern](https://github.com/phedberg/Woff-releases/releases/download/v0.1.13/WoffServer-0.1.13-linux.zip)
 (filerna som slutar på `-linux.zip`). Äldre versioner finns under
 [Releases](https://github.com/phedberg/Woff-releases/releases).
 
@@ -33,7 +33,7 @@ Det finns inget installationsprogram. Vill du ta bort spelet raderar du mappen.
 
 1. Ladda ner servern och packa upp zip-filen på samma sätt.
 2. Öppna mappen `WoffServer` och dubbelklicka på `start_server.bat`. Fönstret som öppnas är serverns konsol.
-3. Vid första starten skapas `server.cfg`. Där ändrar du världens namn, lösenord, port och annat. Skriv
+3. Vid första starten skapas `server.cfg`. Där ändrar du världens namn och storlek, lösenord, port och annat. Skriv
    `restart` i konsolen efteråt.
 4. Om Windows brandvägg frågar: tillåt åtkomst.
 5. Öppna UDP-portarna 1414 och 1415 i routern om vänner utanför ditt nätverk ska kunna ansluta.
@@ -134,6 +134,92 @@ versioner. Starta alltid servern med `start_server.bat`, så stannar den i samma
 Skriv `hjälp` (`help`) i serverns fönster för alla kommandon. Språket väljs med `language` i `server.cfg`.
 
 ## Release notes
+
+### 0.1.13 – 2026-12-28
+- Åtta unika saker som det bara finns en av i hela världen. Var och en väcks på sitt eget sätt och slutar med en svår boss:
+  - Skördeklockan i Åkermarken: ring i klockan, överlev tre vågor av fågelskrämmor och drängar och möt Kornkungen.
+  - Draugkungens hög i De Odödas Land: öppna den förbannade kistan, håll ut i 75 sekunder medan de döda kryper upp ur marken, och möt Draugkungen Hamund.
+  - Jättehornet i Trollbergen: blås i hornet, så kliver stenjätten Hrungner fram över bergen.
+  - Nornornas källa i Dimheden: tänd Urds, Verdandis och Skulds stenar inom 30 sekunder för att väcka Ödesväktaren. Varje sten väcker sina egna vakter.
+  - Fafners guldhög i Askvidderna: draken sover på guldet. Kommer du för nära, eller slår du till, vaknar han.
+  - Skadis tron i Frostvidderna: sätt dig på tronen och håll ringen runt den i 75 sekunder. Står ingen i ringen går tiden bakåt. Sedan kommer Skadi själv.
+  - Kungens sista slagfält i De Odödas Land: res den fallne kungens fana och möt Den döda kungen (se nedan).
+  - Fenrisgrottan i Skärgården: en egen grotta på nivå 64 där Fenrisulven väntar längst in, med ulvbröder, skuggvandrare och troll i gångarna.
+- Bossarna på de unika platserna tappar alltid minst ett av platsens egna föremål, ofta ett legendariskt, och flera episka. Ju fler ni är, desto tåligare blir bossen och desto fler fiender kommer. När en plats är besegrad får hela världen veta vem som gjorde det, och sedan sover platsen i sex timmar. Går alla därifrån mitt i striden somnar platsen om. Platserna syns som en stjärna på kartan när du har utforskat området.
+- Tunnlarna smälter in i naturen: mynningarna är öppna (ingen stenvägg tvärs över ingången längre) och sitter i en bergvägg med en klippkant av mossiga block, stenblock, buskar och tuvor. Berget går som en rundad ås över tunneln, så att tunnelns väggar och tak aldrig sticker upp ur backen. Uppe på berget ovanför en tunnel går man nu på marken, även i branta sluttningar.
+- I startbyn står fyndtavlan nu på andra sidan om anslagstavlan, så att Folkes stånd inte skymmer den. Flygmästarens vingade häst vilar på hans andra sida.
+- Jämnare start: huvudstadens vanliga folk (stadsbor, vakter och de som går omkring) skapas först när man kommer nära dem. Hackandet i startbyn de första sekunderna efter start blev ungefär hälften så långt, och man ser lika mycket folk i staden som förut.
+- Högre FPS vid vatten: speglingarna i vattnet ritas bara när vattnet syns i bild, och mer sällan när kameran står still. I byar och städer vid en sjö gav det 2–4 ms kortare bildrutor när vattnet inte syns.
+- Mindre hack när nya personer och fiender dyker upp: det går ungefär en fjärdedel fortare att sätta ihop en gubbe, och gubbarna ser ut precis som förut.
+- Högre FPS bland mycket folk i byar och städer: gubbarnas fötter och bäcken ritas nu ihop med resten av kroppen, och mantlar och tygpaneler som fladdrar kostar mindre att visa. Din egen gubbe letar också billigare efter saker att använda och kollar billigare om den har fastnat under marken. I huvudstaden blev bildrutorna ungefär 2,5 ms kortare i våra prov. Gubbarna ser ut precis som förut.
+- Mattare ytor överallt: hus, gatsten, tak, tunnor och kärror, gubbarnas kläder, läder, hud och rustningar, snön, gräset och stenarna glänser inte längre som plast. Glas, metall och blöt mark har kvar lite glans.
+- Lövträden behåller sina lummiga lövkronor längre bort, upp till 140 m på högsta grafikkvaliteten och kortare på de lägre. Förut blev de kala, kantiga bollar redan på 90 m håll.
+- Världsträdets port syns på långt håll: zonens egna träd växer inte längre bland rötterna eller i gläntan framför porten.
+- Dvärgarna är stabbigare: bredare bål, axlar och höfter, grövre hals, armar och ben, bredare benställning och ett lite större huvud. Det gäller både spelare och dvärgar i världen, med och utan rustning.
+- Ny, mer naturlig grafik i världen:
+  - Färgerna är mjukare och mer naturliga i stället för skrikigt mättade: mossgrönt, varmt solljus och svala, blågröna skuggor.
+  - Gräset är tätare, med höga, tunna strån som har mörk botten och gyllene toppar när solen lyser igenom. Varje strå har sin egen ton.
+  - Ängarna blommar i fläckar av prästkragar, smörblommor, vallmo, blåklint, lupiner och fingerborgsblommor. Blommorna lutar mot solen, så att de syns från sidan.
+  - Buskarna består av stora, breda blad i en låg och bred form i stället för släta bollar, och ormbunkarna har fint delade blad.
+  - Granar och tallar är täta, mörka och fylliga, även på avstånd. Lövträden har fylligare kronor, lönnarna är gröna och Ängarna har mindre höstfärger.
+  - Jätteträden har rödbrun, räfflad bark i stället för en nästan svart stam med vridna strängar. Kronorna är lummiga lövmassor med trasiga kanter i stället för runda kuddar.
+  - Mossa klättrar i fläckar upp på trädstammarnas skuggsida, mest nära roten.
+  - Skogsbotten är mörk och mossgrön, och skogarna är lite disiga, så att stammarna längre bort bleknar. Mellan träden syns solstrålar hela dagen.
+  - Även på dagen finns ett lätt dis på avstånd och lite dis i dalarna.
+  - Sjöarna är klart turkosa vid stranden och djupt blågröna längre ut.
+  - Vattenfall där marken stupar brant ner i sjöar och hav, med skum och dimma där vattnet slår ner.
+  - Den nya grafiken är lite tyngre för grafikkortet, runt 4 % i våra prov. För att väga upp ritas gräset och blommorna billigare: på avstånd, där ett strå bara är en bildpunkt brett, visas färre men bredare strån.
+- Byar och städer ser ut som gamla stenstäder:
+  - Taken är mest av skiffer och fjällskiffer i gråmauve och skiffergrått, och husen är högre och smalare, oftast två eller tre våningar.
+  - Gatlyktor står längs byarnas gator och lyser på kvällen.
+  - Låga stenmurar med svarta järnstaket och en häck bakom står bland byarnas trästaket.
+  - Träden i byarnas planteringar och i huvudstadens parker har mest höstlöv i rost, brandgult, guld och vinrött. I snön, öknen, djungeln och bland palmerna vid kusten är de gröna som förut.
+  - Gatstenen är större, rundare och mörkare, med djupa fogar.
+- Byborna har finare kläder: kantband i guld, kräm, silver eller vinrött på kragar, ärmslut, fållar och västar, linnehalsdukar och långa rockar med rullkrage, slag och knappar.
+- Vakterna i byar och städer bär vapenrock i byns egen färg, med ett vapenmärke på bröstet (romb, kors, sparre eller stjärna) i guld eller kräm. Manteln och tygpanelerna har samma färg. Huvudstadens vakter bär kungligt blått med en guldstjärna.
+- Nytt ljus och nya material:
+  - Fönster, lyktor och eld glöder med mjuka glorior i skymningen och på natten.
+  - Husens sten, trä, puts och tegel har djupare relief, och glansen skiljer sig mellan materialen: blank glas, metall och nött sten, matt puts och trä. Hörn och fogar har mjuka skuggor.
+  - Kläder har veck, läder mjuka bulor och rustningar hamrade bucklor.
+  - Solens skuggor är mjukare och tonar ut ju längre de är från det som skuggar.
+  - Huden får en varm, röd ton där ljuset går över i skugga, och öron och fingrar lyser rött när solen står bakom.
+- Speglingar i sjöar och hav: hus, träd, berg och himmel speglas i vattnet, krusat av vågorna. Speglingarna är bara igång nära vatten. De är på i grafikkvaliteterna Hög och Ultra, och du kan slå av eller på dem under Esc → Grafik → Effekter. Nära vatten kostar de en del FPS.
+- Världens storlek går att ställa in, från halva dagens yta upp till elva gånger så stor (1000 % större). En egen server ställer in det bland sina inställningar, och när du skapar en egen värld i spelet väljer du storlek där. Zonerna blir större eller mindre, men byarna, städerna, lägren och grottorna är lika många: i en större värld är det längre mellan dem, med mer natur, fler fiender och fler platser utmed vägarna. Byter en server storlek på en värld som redan finns hamnar alla vid lägret i den zon de var i, och det de redan har utforskat på kartan följer med. Första gången en stor värld byggs kan det ta några minuter, och det står på laddningsskärmen.
+- Skelettkrigare i De Odödas Land: resterna av en fallen här har rest sig ur leran, i rostiga hjälmar och ringbrynjor och urblekta vapenrockar i rött, blåsvart och senapsgult. Det finns svärdsmän med sköld, spjutbärare och bågskyttar som spänner sina långbågar och skjuter på håll. Skeletten har revben, ryggrad, bäcken, skallar med käke och tänder och svagt blå ögon. Elitkrigarna är riddare med tunnhjälm, lång brynja, trasig mantel och tvåhandssvärd.
+- Gravvinge, en ny sällsynt varelse i De Odödas Land: en skelettdrake som dog för länge sedan men aldrig fick vila. Vingarna är trasiga och hålen syns mot himlen, torkad hud hänger i trasor över revbenen, och i bröstkorgen fladdrar en kall blå låga som flammar upp när den anfaller. När den är svårt skadad skriker den, och skelettkrigare reser sig ur leran. Den kan tappa två episka föremål: Gravvinges Skulderblad och Gravvinges Sista Tand.
+- Kungens sista slagfält, en ny unik plats i De Odödas Land: en raserad borg med rasade murar, stormstegar och ett kärntorn med ett kallt sken i ett fönster. Framför den ligger ett fält av mörk, blöt lera med vattenfyllda hjulspår och fotspår, där svärd, spjut och pilar står kvar där de föll, bland sköldar, hjälmar, ben och söndertrasade fanor. Mitt på fältet ligger den fallne kungens fana. Res den, så klöser sig hans här upp ur leran, skelett efter skelett, i tre vågor. Sedan rider Den döda kungen ut genom borgporten på sitt hästskelett och kallar på fler. När han faller sjunker hans här tillbaka i leran. Han tappar alltid minst ett av platsens fyra egna föremål: Den Döda Kungens Klinga, Den Rostiga Kronan, Fanbärarens Tornsköld och Benhästens Sporrar.
+- Bossarnas namn i "… har fallit!" och fiendernas stridsrop när de träffar dig visas nu på ditt språk.
+- Slitna rustningar: Draugar och andra odöda bär mörkt, anlupet järn med stora rostfläckar, mest nertill, och små rostgropar. Vanligt stål är lite mörkare och har bara enstaka gropar, repor och smutsfläckar. Ringbrynjor har täta, små ringar i stället för stora prickar. Ben ser gamla ut: gulnade och fläckiga, med jord i skrymslena och fina sprickor på nära håll.
+- De odödas krigare, som Draugarna, bär ringbrynjekragar över axlarna och sönderrivna mantlar med revor nerifrån. Eliterna och bossarna bland dem bär tunnhjälm med en taggig krona av mörkt guld, och ögonen glöder rött genom ögonspringan.
+- Eliter och bossar springer nu ikapp dig när de jagar dig: det går inte längre att bara springa ifrån dem, och de hinner slå dig medan du flyr. De ger upp först när de har kommit långt från sin plats. Vill du komma undan får du bromsa dem, binda dem vid marken eller ta till en sprintförmåga eller ett riddjur.
+- Grottgrupper (G eller den nya knappen med grottporten i ikonmenyn till höger): ställ dig i kön som tank, DPS eller helare till en eller flera grottor som passar din nivå. När servern har en hel grupp, en tank, tre DPS och en helare, räknar spelet ner några sekunder och teleporterar sedan in er tillsammans i samma grotta, även mitt i en flygresa.
+  - Den som inte vill kan tacka nej under nedräkningen, och då står de andra kvar i kön med samma plats. Medan du köar syns en liten grottport vid minikartan som visar hur länge du har väntat.
+  - Bara krigare kan köa som tank och bara helare som helare. Alla kan köa som DPS.
+  - Ingen teleporteras förrän hela gruppen är redo. Är någon död väntar de andra, och rutan visar hur många som är redo, till exempel "4 av 5". Hoppar någon av, kopplar ner eller hinner inte bli redo inom två minuter blir det ingen grupp, och de som var redo står kvar i kön med samma plats.
+  - Rollen följer utrustningen du bär. Byter du till utrustning som inte passar rollen medan du köar, tas du ur kön och får veta varför.
+  - Grottgrupper kräver en server: öppna världen för vänner eller anslut till en server.
+- Skarpare bild: på grafikkvaliteterna Hög och Ultra jämnas kanterna nu ut med MSAA 4× i stället för TAA, som gjorde bilden mjuk. Kanter, gatsten, puts, takfjäll och bark är knivskarpa även långt bort, och det kostar ungefär lika mycket som förut. Har du Hög eller Ultra med TAA får du den nya kantutjämningen automatiskt. Vill du ha TAA tillbaka väljer du det under Esc → Grafik → Effekter. Den dynamiska upplösningen sänker inte längre 3D-bilden under tre fjärdedelar av full upplösning, eftersom bilden blev grötig och disig vid hälften.
+- Korparna som cirklar över fiendernas fästen har fått tillbaka vingarna och stjärten, och kråkmästarnas runristade spjut har fått tillbaka åsen mitt på bladet. De syntes inte förut.
+- Spelet och servern behöver båda den här versionen för att kunna spela ihop.
+- Saker man ska hitta i uppdrag (örter, kistor, fällor med flera) hamnar inte längre i träd, stenar eller branter. De ligger på öppen mark där man kan gå fram och ta dem.
+- Uppdragssaker som svävande fiender tappar faller ner till marken i stället för att bli hängande i luften.
+- Målramen visar inte längre 0 % liv på en fiende som fortfarande lever.
+- Gubbarna har fått stora, vida mantlar som fladdrar när man springer, med ett broderat guldmärke på ryggen. Märket visar klassen, och vakterna bär sin bys färg och märke.
+- Fler får mantel: redan ovanliga bröstplagg ger en, en del bybor bär en färgstark kappa, och fiendernas ledare syns på sin mantel.
+- Starkare färger på kläder och rustningar, större axelskydd och lite kraftigare kroppar, så att gubbarna syns och känns igen på avstånd.
+- Byar och städer i de flesta zoner har blivit ljusa och sagolika, med färgglada tegeltak, blanka blå tornhuvar, vitt korsvirke och en stor stenfontän med vattenbågar på torget.
+- Huvudstaden har fått ljusa murar, blå spiror och blå banér och vimplar längs muren.
+- Runt byarna växer nu blomsterängar, och slingrande jordstigar leder ut i landskapet. I de mörka zonerna (Mörka Skogen, De Odödas Land, Dimheden, Askvidderna och Frostvidderna) är städerna lika dystra som förut.
+- Nya, ljusare besvärjelseeffekter: en lysande magisk cirkel med runor ritas fram i marken under den som kastar, syns tydligt även i stark sol och skärs inte av ojämn mark. Träffar gnistrar som stjärnor.
+- Hugg lämnar breda ljusbågar, läkningen virvlar upp runt gubben utan att dölja den, och skyddande förmågor får en glödande sköld.
+- Nivå upp ger en stor gyllene cirkel med ljusringar i marken i stället för en platt gul pelare. Nu ser även andra spelare när någon går upp i nivå, kastar eller hugger.
+- Färjorna är nu stora fullriggade skepp med tre master, segel i flera våningar som buktar fyllda av vind, vimplar och flaggor, tydliga linor mot himlen och upplysta akterfönster. De ligger tungt i vattnet med vågor som slår mot skrovet.
+- Havet har fått vågor som rör sig, skumkammar, en glittrande solväg och kölvatten bakom skeppen.
+- Man ser mycket längre: kuster, öar och berg syns flera kilometer bort, och horisonten böjer sig mjukare.
+- Klara dagar är klarare: tunnare dis, starkare sol och luftiga stackmoln.
+- När man flyger lyser landskapet i skarpt, varmt guldljus med klar luft nära och dis bara i dalarna och långt bort. Skogen på avstånd är mörkare och grönare.
+- Föremålens namn visas nu på ditt språk överallt: i chatten, i "[E] Plocka upp …", när du säljer och i meddelanden. Förut stod de flesta slumpade namn, som "Rostig dolk" eller "Härdad stridshammare av Björnen", kvar på svenska.
+- "Du går in i …" visar nu zonens namn och nivå på ditt språk.
 
 ### 0.1.11 – 2026-12-24
 - Servern klarar många fler spelare samtidigt. I våra prov höll den full takt (60 uppdateringar i sekunden) med 100 och 200 spelare, och 55–59 med 300 spelare.
